@@ -62,7 +62,7 @@
         <p>
 						Explain why your work in (a) and (b) together with some algebra shows that
 						<md>
-							AV_{[a,a+h]} = \sin(a) \cdot \frac{\cos(h)-1}{h} - \cos(a) \cdot \frac{\sin(h)}{h}
+							AV_{[a,a+h]} = \sin(a) \cdot \frac{\cos(h)-1}{h} + \cos(a) \cdot \frac{\sin(h)}{h}
 						</md>.
 					</p>
       </statement>
@@ -84,7 +84,7 @@
             <mrow>&amp;= \frac{\sin(a)(\cos(h)-1) + \cos(a)\sin(h)}{h}</mrow>
             <mrow>&amp;= \sin(a) \cdot \frac{\cos(h)-1}{h} + \cos(a) \cdot \frac{\sin(h)}{h}</mrow>
           </md>
-          which matches the stated formula (noting the sign: the formula in the problem has <m>\frac{\cos(h)-1}{h}</m>, which equals the same as written).
+          which matches the stated formula.
         </p>
       </solution>
     </task>
